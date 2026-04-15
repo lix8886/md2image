@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "md2image"
+version = "0.1.4"
+description = "Render Markdown/Image to PIL Images with flexible layout composition"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    {name = "Xiang Li"}
+]
+dependencies = ["pillow>=9.0"]
+
+[project.urls]
+Homepage = "https://github.com/lix8886/md2img"
+Repository = "https://github.com/lix8886/md2img"
+
+[tool.setuptools.packages.find]
+where = ["src"]
